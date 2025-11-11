@@ -1,0 +1,43 @@
+{
+  "ORD-DEMO-001": {
+    "id": "ORD-DEMO-001",
+    "projectName": "Centro Comercial Plaza Mayor",
+    "clientName": "Administración Plaza Mayor",
+    "location": "Avenida Principal 123",
+    "status": "completada",
+    "devices": [
+      {
+        "name": "Cámara IP",
+        "type": "cameras",
+        "quantity": 8,
+        "unitTime": 25,
+        "estimatedTime": 200,
+        "complexity": "medium"
+      },
+      {
+        "name": "NVR (Grabador)",
+        "type": "nvr",
+        "quantity": 1,
+        "unitTime": 45,
+        "estimatedTime": 45,
+        "complexity": "high"
+      }
+    ],
+    "estimatedTime": {
+      "baseTime": 245,
+      "withComplexity": 257,
+      "contingency": 39,
+      "total": 296
+    },
+    "complexity": {
+      "score": 3,
+      "multiplier": "1.10",
+      "level": "Alta"
+    },
+    "floorPlanUrl": "https://example.com/plano-plaza-mayor.pdf",
+    "notes": "Incluye instalación de cableado estructurado",
+    "googleDocId": null,
+    "createdAt": "2024-01-10T10:30:00Z",
+    "createdBy": "admin"
+  }
+}

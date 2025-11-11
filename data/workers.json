@@ -1,0 +1,32 @@
+{
+  "WRK-DEMO-001": {
+    "id": "WRK-DEMO-001",
+    "name": "Juan Pérez",
+    "email": "juan.perez@company.com",
+    "phone": "+34612345678",
+    "notificationMethod": "email",
+    "role": "technician",
+    "team": "instalaciones",
+    "active": true,
+    "createdAt": "2024-01-15T08:30:00Z",
+    "googleDocId": null,
+    "totalResponses": 0,
+    "lastNotification": null,
+    "lastResponse": null
+  },
+  "WRK-DEMO-002": {
+    "id": "WRK-DEMO-002",
+    "name": "María García",
+    "email": "maria.garcia@company.com",
+    "phone": "+34687654321",
+    "notificationMethod": "whatsapp",
+    "role": "technician",
+    "team": "mantenimiento",
+    "active": true,
+    "createdAt": "2024-01-20T09:15:00Z",
+    "googleDocId": null,
+    "totalResponses": 0,
+    "lastNotification": null,
+    "lastResponse": null
+  }
+}
